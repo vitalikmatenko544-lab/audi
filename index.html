@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Audi Archive — интерактивный каталог моделей Audi, двигателей и истории бренда.">
+	<title>Audi Archive — история в движении</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<a class="brand" href="#top" aria-label="Audi Archive, на главную"><span class="brand-mark">◉◉◉◉</span><span>AUDI <em>ARCHIVE</em></span></a>
+		<nav class="main-nav" aria-label="Основная навигация">
+			<a href="#models">Модели</a>
+		</nav>
+		<a class="header-cta" href="#models">Исследовать <span>↗</span></a>
+	</header>
+
+	<main id="top">
+		<section class="hero">
+			<div class="hero-copy">
+				<p class="eyebrow"><span></span> Коллекция quattro · 1909—2025</p>
+				<h1>История в<br><i>движении.</i></h1>
+				<p class="hero-text">Изучай культовые модели Audi и находи автомобиль, который подходит именно тебе.</p>
+				<div class="hero-actions"><a class="button button-dark" href="#models">Смотреть модели <span>↓</span></a></div>
+			</div>
+			<div class="hero-visual">
+				<div class="hero-image"></div>
+				<div class="image-label"><strong>R8 V10</strong><span>суперкар Audi</span></div>
+				<div class="hero-index">01 <span>/ 04</span></div>
+			</div>
+		</section>
+
+		<section class="section models-section" id="models">
+			<div class="section-heading"><div><p class="eyebrow"><span></span> Коллекция</p><h2>Найди свою <i>Audi.</i></h2></div><p class="section-note">Выбери направление и<br>исследуй легенды бренда.</p></div>
+			<div class="catalog-toolbar">
+				<div class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Найти модель, например A6" aria-label="Поиск модели Audi"><kbd>/</kbd></div>
+				<div class="filter-list" role="group" aria-label="Фильтр по категории"><button class="filter active" data-filter="all">Все <span>13</span></button><button class="filter" data-filter="sport">Спорт <span>04</span></button><button class="filter" data-filter="sedan">Седаны <span>04</span></button><button class="filter" data-filter="suv">SUV <span>03</span></button><button class="filter" data-filter="electric">e-tron <span>02</span></button></div>
+			</div>
+			<div class="model-grid" id="modelGrid"></div>
+			<p class="empty-state" id="emptyState">Ничего не найдено. Попробуй другое название.</p>
+		</section>
+
+		<section class="origin-section section" id="origin">
+			<div class="section-heading"><div><p class="eyebrow"><span></span> Два поколения</p><h2>С первого<br>до <i>нового.</i></h2></div><p class="section-note">История Audi<br>в двух автомобилях.</p></div>
+			<div class="origin-grid">
+				<article class="origin-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/August-Horch-Museum_02.JPG/1280px-August-Horch-Museum_02.JPG" alt="Audi-A, первая модель Audi" loading="lazy"><div class="origin-card-copy"><span class="origin-year">1910</span><h3>Audi-A</h3><p>Audi-A стала первой моделью марки после основания Audi Automobilwerke. Это лёгкий автомобиль с 2,6-литровым четырёхцилиндровым двигателем, положивший начало истории Audi.</p></div></article>
+				<article class="origin-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWf6Iq4Ki4DuuJIR9Jr_Wahv0uvAOOqXGjSgmupKgnKg&amp;s=10" alt="Audi Q9, модель 2026 года" loading="lazy"><div class="origin-card-copy"><span class="origin-year">2026</span><h3>Audi Q9</h3><p>Самая новая Audi в коллекции: большой премиальный SUV 2026 года. Q9 продолжает современный дизайн Audi и рассчитан на простор, комфорт и передовые технологии.</p></div></article>
+			</div>
+		</section>
+
+		<section class="sports-section section" id="sports">
+			<div class="section-heading"><div><p class="eyebrow"><span></span> Спорткары Audi</p><h2>От quattro<br>до <i>R8.</i></h2></div><p class="section-note">Первый и самый новый<br>спортивный характер Audi.</p></div>
+			<div class="sports-grid">
+				<article class="sports-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Audi_Urquattro_im_EFA-Museum_f%C3%BCr_Deutsche_Automobilgeschichte_in_Amerang_im_Chiemgau_%287555139086%29.jpg/1280px-Audi_Urquattro_im_EFA-Museum_f%C3%BCr_Deutsche_Automobilgeschichte_in_Amerang_im_Chiemgau_%287555139086%29.jpg" alt="Audi Quattro 1980 года" loading="lazy"><div class="sports-card-copy"><span class="origin-year">1980 · первый</span><h3>Audi Quattro</h3><p>Первый легендарный спорткар Audi с постоянным полным приводом quattro. Он изменил представление о раллийных автомобилях и стал основой спортивного характера марки.</p></div></article>
+				<article class="sports-card"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/2018_Audi_R8_Coupe_V10_plus_Front.jpg" alt="Audi R8 V10" loading="lazy"><div class="sports-card-copy"><span class="origin-year">2023 · новый</span><h3>Audi R8</h3><p>Современный флагман спортивной линейки Audi с атмосферным двигателем V10, мощностью до 620 л.с. и фирменной среднемоторной компоновкой.</p></div></article>
+			</div>
+		</section>
+
+	</main>
+	<script src="script.js"></script>
+</body>
+</html>
